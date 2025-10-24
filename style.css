@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  width: 300px;
+  border-radius: 20px;
+  padding: 30px 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #66a6ff;
+}
+
+h2 {
+  margin-top: 15px;
+  color: #333;
+}
+
+.bio {
+  color: #555;
+  font-size: 14px;
+  margin: 8px 0 15px;
+}
+
+.socials .btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #66a6ff;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 25px;
+  margin: 5px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.socials .btn:hover {
+  background: #558de8;
+}
